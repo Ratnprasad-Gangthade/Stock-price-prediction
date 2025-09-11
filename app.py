@@ -3,7 +3,7 @@ import plotly.graph_objs as go
 from stock_predictor import download_data, train_models, predict
 from news_sentiment import get_news_sentiment
 from risk_detection import calculate_risk
-from backtesting import simple_backtest
+from backtesting import simple_backtest 
 
 st.set_page_config(page_title="Stock Market Prediction App", layout="wide")
 
